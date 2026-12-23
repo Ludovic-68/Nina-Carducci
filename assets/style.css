@@ -90,13 +90,16 @@ body {
 	font-size: 14px;
 }
 
-#gallery {
-	/*	min-height: 100vh; */
-}
 .title{
 	text-align: center;
 	padding-block: 2em;
+	font-size: 28px;
 }
+
+.form-container h2 {
+	font-size: 28px;
+}
+
 .gallery .nav {
 	justify-content: center;
 }
