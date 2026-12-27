@@ -253,6 +253,13 @@ input[type="submit"] {
 	padding: .5em 1em
 }
 
+.carousel-control-prev {
+	color: black;
+}
+.carousel-control-next {
+	color: black;
+}
+
 @media all and (max-width: 1180px) {
 	.picture {
 		flex : 2;
